@@ -1,0 +1,28 @@
+{
+  "name": "jakala_backstopjs",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "backstop test",
+    "backstop:test": "backstop test",
+    "backstop:reference": "backstop reference",
+    "backstop:approve": "backstop approve",
+    "backstop:openReport": "backstop openReport",
+    "backstop:init": "backstop init"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/oleksandrsvyrydenko/jakala_backstopjs.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/oleksandrsvyrydenko/jakala_backstopjs/issues"
+  },
+  "homepage": "https://github.com/oleksandrsvyrydenko/jakala_backstopjs#readme",
+  "description": "",
+  "devDependencies": {
+    "backstopjs": "^6.3.25"
+  }
+}
